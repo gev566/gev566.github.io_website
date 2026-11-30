@@ -10,9 +10,9 @@ addressInfo|Moscow, Goncharnaya str., 38, 2/1/11, office 8
 workDays|Week Days: 09.00 to 18.00 Sunday: Closed
 whoWeAre|WHO WE ARE
 whoWeAreText1|Development, Implementation and Support
-whoWeAreText2|Cloud Virtualization and Data Storage Systems
+whoWeAreText2|of Virtualization Systems and Information Security Tools
 whoWeAreItem1Title|User-friendly interface
-whoWeAreItem4Desc|Надежное и эффективное резервное копирование данных.
+whoWeAreItem4Desc|Reliable and efficient data backup.
 whoWeAreItem5Title|3D support
 whoWeAreItem5Desc|Support for three-dimensional graphics for an optimal virtual machine experience.
 whoWeAreItem3Desc|We contribute to the development of domestic technologies and products.
@@ -22,7 +22,6 @@ whoWeAreItem2Title|Information protection
 whoWeAreItem3Title|Import substitution
 whoWeAreItem4Title|Backup
 webDevelopment|Web Development
-whoWeAreItem5Desc|We carry more than just good coding skills. Our experience makes us stand out from other web development.
 mobileDevelopment|Mobile Development
 whoWeAreItem6Desc|Create complex enterprise software, ensure reliable software integration, modernise your legacy system.
 uIUXDesign|UI/UX Design
@@ -36,7 +35,7 @@ whoWeAreItem10Desc|Over the past decade, our customers succeeded by leveraging I
 address|Address
 phone|Phone
 eMail|E-Mail
-companyHistoryDesc2|BFC LLC was founded in 2019, but the history of our developments began back in 1997. Over the years of our existence, we have achieved significant success in the field of virtualization and information security.
+companyHistoryDesc2|BFG JSC was founded in 2019, but the history of our developments began back in 1997. Over the years, we have achieved significant success in virtualization and information security.
 footerDesc|Copyright © 2023 BFG JSC. All rights reserved.
 aboutCompany|About Company
 aboutCompanyDesc|BFG JSC is a Russian developer of software and information security tools. The company develops solutions in the field of operating systems, virtualization and storage systems, as well as provides services for the design of secure scalable information systems. All work is carried out taking into account information security requirements.
@@ -44,7 +43,7 @@ aboutCompanyDesc2|In addition to its own solutions, the company provides support
 aboutCompanyDesc3|The Zvezda software package
 aboutCompanyDesc4|Storm data storage system
 aboutCompanyDesc5|Our team brings together experts in the field of information systems development and design with many years of experience.
-aboutCompanyDesc6|Our developments can be found in the "Products" section.
+aboutCompanyDesc6|You can explore our developments in the
 aboutCompanyTechStackHeader|Technology Stack and Competencies
 aboutCompanyTechStack|We pay great attention to the selection and application of modern technologies to ensure the outstanding quality of our products. Below is our technology stack and the areas in which we have high competencies:
 aboutCompanyTechStack2|HTML, CSS3 and JavaScript (JS): We create creative and interactive web applications using HTML, CSS3 and JavaScript. Our designers and developers work closely together to provide a beautiful and intuitive user interface.
@@ -52,25 +51,25 @@ aboutCompanyTechStack3|Golang: Our development team has significant experience i
 aboutCompanyTechStack4|C/C++: We have deep knowledge in the field of C/C++, and these languages are the basis for the development of system software and solutions with increased performance requirements.
 aboutCompanyTechStack5|Python: Python is used by us to develop scripts, automate tasks, and develop applications using frameworks such as Django and Flask.
 aboutCompanyTechStack6|Tailwind CSS: We actively use Tailwind CSS for fast and flexible user interface development. This framework allows us to create creative designs with a minimum of effort.
-aboutCompanyTechStack7|Next and Vue.js: We are developing modern web applications using Nuxt.js and Vue.js. These frameworks allow us to create high-speed applications with convenient state management.
-aboutCompanyTechStack8|gRPC and Protobuf: We use GPS and Protobuf to create efficient and reliable APIs between our microservices. These technologies allow us to easily share data between the components of our applications.
+aboutCompanyTechStack7|Nuxt and Vue.js: We develop modern web applications using Nuxt.js and Vue.js. These frameworks allow us to build fast applications with convenient state management.
+aboutCompanyTechStack8|gRPC and Protobuf: We use gRPC and Protobuf to build efficient and reliable APIs between our microservices. These technologies make it easy to exchange data between the components of our applications.
 aboutCompanyTechStack9|Linux: We develop and deploy our applications on the Linux platform, which ensures the stability and high performance of our services.
 aboutCompanyTechStack10|Docker: We use Docker to containerize our applications, which simplifies the deployment and management of our microservices, as well as provides scalability and isolation.
 aboutCompanyTechStackEnd|This is only a small part of the technologies that we use in our work. Our team is also actively exploring and implementing new tools and methodologies to always stay at the forefront of the development world. Our experience and expertise make us a reliable partner for your technology projects.
 ourValuesPrinciplesDesc|We value innovation, quality and safety in everything we do. Our company strives for the development of domestic technologies and for long-term relationships with our customers.
 iNN|INN
-cPP|CIO
+cPP|KPP
 activeClients|CLIENTS
 productsDone|PROJECTS
 teamAdvisors|TEAM
 gloriousYears|YEARS
-about|About
-aboutPageAboutTitle|Transform Your Business With The Leading IT Solution rovider.
+about|About us
+aboutPageAboutTitle|Transform Your Business With The Leading IT Solutions Provider.
 aboutPageAboutDesc|We listen. We advise. We design, together. Happy customers and ongoing relationships are what we strive for. Success is measured by results, the most important being how our clients feel about their experience with us.
 appDevelopment|App Development
 oURProcess|OUR PROCESS
-oURProcessTitle|Driving Client Results Utilizing New
-oURProcessTitle2|Innovation Points of view
+oURProcessTitle|Achieving Client Results Using
+oURProcessTitle2|Innovative Technologies
 oURProcessItem1Title|End to End Solutions and Services Guaranteed
 oURProcessItem1Desc|Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. per inceptos himenaeos.
 oURProcessItem2Title|Ahead of The Curve We Future-proof Your IT
@@ -78,7 +77,7 @@ oURProcessItem2Desc|Fusce nec tellus sed augue semper porta. Mauris massa. Vesti
 oURProcessItem3Title|Experience Certainty Every Project Executed Successful
 oURProcessItem3Desc|Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. per inceptos himenaeos.
 readMore|Read More
-latestCaseStudies|LATEST CASE STUDIES
+latestCaseStudies|Domestic virtualization and information security technologies
 productsPageTitle|Read now our recent
 productsPageTitle2|Products
 getInTouch|GET IN TOUCH
@@ -102,33 +101,33 @@ newYork|New York
 oС42Date|6 June 20
 oС42Client|John Amanda
 innovativeInterfaces|Innovative Interfaces
-FIPSRegistration|Регистрация в ФИПС
-procuratorProductName|«Программный комплекс «Прокуратор»
-procuratorFIPSRegistrationDate|Дата регистрации: 13.10.2023
-procuratorFIPSRegistrationNumber|Номер регистрации (свидетельства): 2023681429
-procuratorReferat|Программный комплекс «Прокуратор» является платформой для управления гипервизором. Поддерживает развертывание виртуальных машин с гостевыми ОС семейства Windows и Linux, подключение хранилищ и создание виртуальных сетей. Тип ЭВМ: х86_64 с поддержкой INTEL-VT или AMD-V; ОС: LINUX версии не ниже 5.х.х
-sphereProductName|«Программный комплекс «Сфера»
-sphereFIPSRegistrationDate|Дата регистрации: 13.10.2023
-sphereFIPSRegistrationNumber|Номер регистрации (свидетельства): 2023681428
+FIPSRegistration|FIPS registration
+procuratorProductName|Procurator software suite
+procuratorFIPSRegistrationDate|Registration date: 13.10.2023
+procuratorFIPSRegistrationNumber|Registration (certificate) number: 2023681429
+procuratorReferat|The Procurator software suite is a platform for managing a hypervisor. It supports deploying virtual machines with Windows and Linux guest operating systems, connecting storage and creating virtual networks. Computer type: x86_64 with Intel VT or AMD-V support; OS: Linux 5.x.x or later.
+sphereProductName|Sphere software suite
+sphereFIPSRegistrationDate|Registration date: 13.10.2023
+sphereFIPSRegistrationNumber|Registration (certificate) number: 2023681428
 sphereReferat|Программный комплекс «Сфера» предназначен для создания платформы централизованного (через единую консоль) управления виртуальной инфраструктурой. С помощью ПК «Сфера» осуществляется управление жизненным циклом всех виртуальных машин, мониторинг их состояния, отслеживание возникающих ошибок, масштабирование виртуальной инфраструктуры, контроль всех хостов и кластеров, управление режимом высокой доступности и отказоустойчивости, создание программно- определяемых распределённых систем хранения. Тип ЭВМ: х86_64 с поддержкой INTEL-VT или AMD-V; ОС: ОС с ядром LINUX версии не ниже 5.х.х.
-teleportProductName|«Программный комплекс «Телепорт»
-teleportFIPSRegistrationDate|Дата регистрации: 10.10.2023
-teleportFIPSRegistrationNumber|Номер регистрации (свидетельства): 2023681064
-teleportReferat|Программный комплекс предназначен для создания инфраструктуры виртуальных рабочих столов (VDI) и реализует возможности управления всеми виртуальными рабочими станциями с централизованной консоли, поддержку работы с несколькими мониторами, воспроизведение видео и видеоконференцсвязи, подключение к периферийным устройствам, а также обеспечивает легкое масштабирование для поддержки растущего числа виртуальных компьютеров и балансировку вычислительных ресурсов для наибольшей производительности всей виртуальной инфраструктуры. Тип ЭВМ: х86_64 с поддержкой INTEL-VT или AMD-V; ОС: с ядром Linux версии не ниже 5.х.х.
+teleportProductName|Teleport software suite
+teleportFIPSRegistrationDate|Registration date: 10.10.2023
+teleportFIPSRegistrationNumber|Registration (certificate) number: 2023681064
+teleportReferat|The software suite is designed to build a virtual desktop infrastructure (VDI). It lets you manage all virtual workstations from a central console, supports multiple monitors, video playback, video conferencing and connecting peripheral devices. It also scales easily to support a growing number of virtual computers and balances computing resources for the best performance of the whole virtual infrastructure. Computer type: x86_64 with Intel VT or AMD-V support; OS: Linux kernel 5.x.x or later.
 oС42InnovativeInterfaces|Lorem Ipsum — это просто текст-пустышка полиграфической и наборной индустрии. Lorem Ipsum был стандартным текстом-пустышкой в отрасли с 1500-х годов, когда неизвестный типограф взял гранку шрифтов и переделал ее, чтобы сделать книгу образцов шрифтов. Он пережил не только пять столетий, но и скачок в электронную верстку, оставшись по существу неизменным. Он пережил не только пять столетий, но и скачок в электронную верстку, оставшись по существу неизменным. оставаясь по существу неизменными.
 youMayAlsoKnowHowItUses|Вы также можете знать, как он используется в сфере ИТ?
 oС42YouMayAlsoKnowHowItUses|Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. remaining essentially unchanged.
 projectResultBenefitsProject|Project Result & Benefits of Project
 oС42ProjectResultBenefitsProject|It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using ‘Content here, content here’, making it look like readable English. Many desktop publishing packages and web page editors now.
 moreProducts|More Products
-oС42|ОС42
+oС42|OS42
 procurator|Procurator
 sphere|Sphere
 teleport|Teleport
 remoteConsole|Remote Console
 stormStorage|Storm Storage
 procuratorGuestTools|Procurator GuestTools
-projectDetail|Project Detail
+projectDetail|Product Details
 procuratorOС42Desc|A hypervisor management and virtual machine orchestration system that provides convenient management and control of virtual environments.
 procuratorGuestToolsDesc|Guest utilities to optimize the operation of virtual machines and support 3D graphics.
 remoteConsoleDesc|A client for remote access to virtual machines, which allows you to work effectively with virtual environments.
@@ -155,3 +154,58 @@ cyberSecurityDesc|Dolor sit amet consectetur elit sed do eiusmod tempor incididu
 analyzingITServices|Analyzing IT services
 analyzingITServicesDesc|We help transform the world’s most important businesses into vigorous organizations that anticipate the agile unpredictable, adapt rapidly to disruption and outcompete opposition. We work with clients who not hide from the future but want define clients with high potential and high ambition.
 analyzingITServicesDesc2|We help transform the world’s most important businesses into vigorous organizations opposition. We work with clients who not hide from the future but want define clients with high potential and high ambition.
+vacancy|Careers
+aboutCompanyDesc6.2|"Products" section.
+send|Send
+sent|Sent
+oc42ProductDesc1|OS42 is a specialized hypervisor-type operating system (a type 1 hypervisor). OS42 helps create a virtual environment on computers and servers, as well as on virtual machines. Its built-in hypervisor is installed directly on the device and helps manage all of this. It also manages virtual environments, machines and containers, as well as data storage and a software-defined network. It can be installed on a hardware platform.
+guestToolsProductDesc1|Guest tools improve the manageability of a virtual machine by providing drivers for correct screen resolution and for allocating hypervisor resources. Guest tools are also designed to manage input devices.
+procuratorProductDesc|The platform works with different types of storage, such as NFS, LVM and our own distributed storage "Storm". iSCSI storage and Fibre Channel storage can also be connected. Virtual networks can be created and managed as well.
+procuratorProductDescSubTitle|Key features of the Procurator platform:
+procuratorProductDesc1|Lightweight and high-performance.
+procuratorProductDesc1.2|Procurator is small and includes only the necessary services, which makes it easy to install and provides high performance for virtual machines.
+security|Security.
+procuratorProductDesc2|Procurator provides multi-level protection for the virtual infrastructure, including virtualization and access control mechanisms.
+resourceManagement|Resource management.
+procuratorProductDesc3|Procurator lets you flexibly allocate server resources to virtual machines, ensuring efficient use of computing power and resources.
+procuratorProductDesc4|The Procurator software suite can be used in a variety of scenarios, from server virtualization in data centers to building cloud infrastructures.
+remoteConsoleProductDesc1|Remote Console lets you manage virtual machines remotely from the user's computer. With RC you can manage virtual machines and run each VM in a separate window.
+remoteConsoleProductDesc2|This way you can start, stop, restart and perform other actions on virtual machines without being physically near them.
+sphereProductDesc1|Centralized management:
+sphereProductDesc1.2|Sphere provides a single interface for managing the entire virtual infrastructure, including multiple Procurator servers and many virtual machines. This makes administrators' work simpler and faster.
+sphereProductDesc2|Flexibility and scalability:
+sphereProductDesc2.2|With the Sphere software suite you can easily scale the infrastructure by adding or removing resources, virtual machines and servers as needed.
+sphereProductDesc3|Efficient use of resources:
+sphereProductDesc3.2|Sphere helps optimize the use of computing, network and storage resources, which reduces costs and improves infrastructure performance.
+sphereProductDesc4|High availability and fault tolerance:
+sphereProductDesc4.2|High availability features in the Sphere software suite automatically move virtual machines to other servers in case of a failure, minimizing downtime and keeping the system running. Migration from other virtualization platforms is easy: virtual machines from VMware, Hyper-V and other virtualization systems are transferred safely and intact.
+sphereProductDesc5|Backup and data recovery management:
+sphereProductDesc5.2|Sphere provides tools for backing up and restoring virtual machine data, helping keep it safe and intact in case of emergencies or failures.
+stormStorageToolsProductDesc1|For more details, please contact us:
+ourProducts|Our products
+whoWeAreItem1DetailDesc|A clear and familiar interface, so you don't have to spend time and money on retraining. We make modern technology simple and understandable for everyone.
+whoWeAreItem2DetailDesc|Security is one of our top priorities. Modern encryption technologies and strict security policies create an impenetrable barrier against any attempt at unauthorized access. We guarantee strong protection against vulnerabilities, including various viruses.
+whoWeAreItem3DetailDesc|BFG JSC products are entirely Russian-made. Our drive and goal is to support and develop domestic technologies.
+whoWeAreItem4DetailDesc|Sphere provides tools for backing up and restoring virtual machine data, helping keep it safe and intact in case of emergencies or failures.
+whoWeAreItem5DetailDesc|VDI technologies let you manage a virtual infrastructure with full 3D support, giving real-time access to powerful graphics resources and interactive applications. With VDI you can build a high-performance, scalable work environment where users run graphics-intensive software such as CAD, 3D modeling, visualization and other complex engineering applications, regardless of their location and devices. This opens up new possibilities for remote work, joint project development and higher overall team productivity, giving every user access to the tools and data they need anytime, anywhere.
+vacancyDesc1|We specialize in creating and developing innovative technology solutions, and every person on our team plays an important role in reaching this goal. We are looking for talented specialists who are ready to join us on this exciting journey.
+vacancyDesc2|You can find our current openings below.
+vacancy1|DevOps
+vacancy2|System Engineer
+vacancy4|GoLang Engineer
+vacancy7|System Analyst
+vacancyDesc3|You can send your CV to
+vacancyDesc4|We will be happy to answer any questions you may have.
+vacancyDesc5|We guarantee that your personal information will be handled with complete confidentiality.
+respondVacancyOrContactHR|Apply for a vacancy or contact HR
+name|First name
+surname|Last name
+cityResidence|City of residence
+currentPlaceWork|Current place of work
+desiredPosition|Desired position
+attachResume|Attach CV
+productsProcuratorSub|Hypervisor management system
+productsSphereSub|Orchestration system
+productsTeleportSub|Virtual desktops
+productsRemoteConsoleSub|Console for remote VM management
+productsOS42Sub|Hypervisor OS
